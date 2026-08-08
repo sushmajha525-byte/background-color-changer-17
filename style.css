@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap");
+
+:root {
+  --navy: #102a43;
+  --blue: #1769aa;
+  --cream: #f7f4ed;
+  --white: #ffffff;
+  --text: #243b53;
+  --muted: #627d98;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 22px;
+  color: var(--text);
+  background: var(--cream);
+  font-family: "DM Sans", sans-serif;
+  transition: background-color 0.5s ease;
+}
+
+.color-card {
+  width: min(520px, 100%);
+  padding: 48px;
+  border-radius: 18px;
+  background: var(--white);
+  box-shadow: 0 20px 50px rgba(16, 42, 67, 0.14);
+  text-align: center;
+}
+
+.eyebrow {
+  margin-bottom: 10px;
+  color: var(--blue);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin-bottom: 14px;
+  color: var(--navy);
+  font-family: "Playfair Display", serif;
+  font-size: 2.3rem;
+}
+
+.instructions {
+  margin-bottom: 30px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.color-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.color-button {
+  padding: 16px;
+  border: 0;
+  border-radius: 9px;
+  color: var(--white);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, filter 0.2s;
+}
+
+.color-button:hover {
+  filter: brightness(0.9);
+  transform: translateY(-3px);
+}
+
+.red {
+  background: #c0392b;
+}
+
+.blue {
+  background: #1769aa;
+}
+
+.green {
+  background: #16804b;
+}
+
+.yellow {
+  color: #3d3310;
+  background: #f4c430;
+}
+
+#selectedColor {
+  margin-top: 26px;
+  color: var(--navy);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .color-card {
+    padding: 34px 22px;
+  }
+
+  .color-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
